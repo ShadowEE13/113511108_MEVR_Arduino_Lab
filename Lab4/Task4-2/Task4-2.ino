@@ -27,7 +27,7 @@ const uint8_t SERVO_PIN = 9;       // Servo 函式庫佔用 Timer1 → D9、D10 
                                    // 但 digitalWrite() 照常可用，所以 Trig 接 D10 沒問題
 
 // ================= 機構參數（依實體調整） =================
-float baseAngle = 141.0;           // 軌道水平時的舵機角度（實測：球放著不會自己滾）
+float baseAngle = 129.0;           // 軌道水平時的舵機角度（實測：球放著不會自己滾）
 const float TILT_LIMIT = 17.0;     // 最多偏離水平 ±17°，即 124°~158°
 const int   DIR = +1;              // 球往「離目標更遠」的方向跑 → 改成 -1
 const float MIN_CM = 2.0;          // HC-SR04 最近約 2 cm
